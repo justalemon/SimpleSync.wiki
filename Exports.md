@@ -82,8 +82,11 @@ Gets the current weather in the server.
 * Return Type: bool
 * Parameters:
   * mode (string): The Weather to set.
+  * force (bool): If the Weather should be forced by bypassing the current Weather Transition (optional).
 
 Sets a specific Weather. Returns true if the weather was applied, false otherwise. This does nothing if the Weather Mode is set to Real.
+
+If a Transition is in progress, the export will do nothing. The Transition can be bypassed by setting the **force** parameter to **true**.
 
 ### getTransitionWeather
 
