@@ -1,4 +1,6 @@
-# General 
+> Please note that all of the convars need to be set before starting simplesync
+
+# General
 
 ## simplesync_debug
 
